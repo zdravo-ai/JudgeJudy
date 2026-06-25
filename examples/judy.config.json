@@ -1,0 +1,18 @@
+{
+  "baseUrl": "http://localhost:3000",
+  "reporter": {
+    "format": ["text", "html"],
+    "outputDir": "./judy-reports"
+  },
+  "threshold": {
+    "minScore": 85,
+    "maxFailures": 0,
+    "maxWarnings": 5
+  },
+  "categories": ["Infrastructure", "Security", "Dependencies"],
+  "loop": {
+    "delayMs": 30000,
+    "maxIterations": 50,
+    "untilPass": false
+  }
+}

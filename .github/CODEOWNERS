@@ -1,0 +1,20 @@
+# Each line is a file pattern followed by one or more owners
+# Order is important: the last matching pattern takes precedence
+
+# Default owners for everything
+* @judge-judy-maintainers
+
+# Security-critical code
+/src/auth/ @security-team
+/src/api/ @api-team
+
+# Configuration files
+*.config.* @devops-team
+Dockerfile @devops-team
+
+# Documentation
+*.md @docs-team
+/docs/ @docs-team
+
+# CI/CD
+.github/ @devops-team

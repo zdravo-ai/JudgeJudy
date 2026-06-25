@@ -1,0 +1,23 @@
+# GitHub repository settings
+# Applied via GitHub API or probot/settings
+
+repository:
+  allow_merge_commit: true
+  allow_squash_merge: true
+  allow_rebase_merge: false
+  delete_branch_on_merge: true
+
+branches:
+  - name: main
+    protection:
+      required_pull_request_reviews:
+        required_approving_review_count: 1
+        dismiss_stale_reviews: true
+        require_code_owner_reviews: true
+      required_status_checks:
+        strict: true
+        contexts:
+          - "test (18)"
+          - "test (20)"
+      enforce_admins: true
+      restrictions: null

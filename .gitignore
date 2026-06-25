@@ -7,3 +7,4 @@ coverage/
 .judy-cache.json
 .env
 .env.local
+judy-reports/

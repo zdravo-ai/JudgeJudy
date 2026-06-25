@@ -1,5 +1,11 @@
 # ⚖️ Judge Judy
 
+[![CI](https://img.shields.io/github/actions/workflow/status/judge-judy/ci.yml?branch=main&label=CI)](https://github.com/judge-judy/actions)
+[![Version](https://img.shields.io/npm/v/judge-judy)](https://www.npmjs.com/package/judge-judy)
+[![License](https://img.shields.io/npm/l/judge-judy)](LICENSE)
+[![Coverage](https://img.shields.io/codecov/c/github/judge-judy)](https://codecov.io/gh/judge-judy)
+
+
 **Production Readiness Validation Engine**
 
 Judge Judy runs a comprehensive suite of checks against your project and tells you exactly what needs to be fixed before you ship to production.

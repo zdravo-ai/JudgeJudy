@@ -1,0 +1,14 @@
+#!/usr/bin/env sh
+. "$(dirname "$0")/_/husky.sh"
+
+# Lint staged files
+npx lint-staged --allow-empty 2>/dev/null || npx eslint . --fix 2>/dev/null || true
+
+# Run type check
+npx tsc --noEmit --skipLibCheck 2>/dev/null || true
+
+# Prevent committing .env files
+if git diff --cached --name-only | grep -q '^.env$'; then
+  echo "ERROR: Attempting to commit .env file!"
+  exit 1
+fi
